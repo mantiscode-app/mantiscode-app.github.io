@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de Privacidad — Mantis Code</title>
+  <style>
+    body { font-family: -apple-system, Segoe UI, Roboto, sans-serif; margin: 0; background: #0d1117; color: #e6edf3; }
+    main { max-width: 780px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; line-height: 1.7; }
+    h1 { font-size: 1.8rem; } h2 { font-size: 1.2rem; margin-top: 2rem; color: #79c0ff; }
+    p, li { color: #c9d1d9; }
+    a { color: #58a6ff; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .meta { color: #8b949e; font-size: .9rem; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Política de Privacidad de Mantis Code</h1>
+  <p class="meta">Última actualización: 29 de agosto de 2026</p>
+
+  <p>Mantis Code («el Servicio») es una aplicación y plataforma que permite trabajar con un agente
+  de código sobre tus propios repositorios de GitHub desde dispositivos móviles y escritorio.
+  Esta política explica qué datos tratamos, con qué finalidad y cuáles son tus derechos.
+  El responsable del tratamiento es Mantis Code. Contacto:
+  <a href="mailto:support@mantiscode.app">support@mantiscode.app</a>.</p>
+
+  <h2>1. Datos que tratamos</h2>
+  <ul>
+    <li><strong>Datos de tu cuenta de GitHub:</strong> identificador, nombre de usuario y correo
+    electrónico, obtenidos mediante OAuth cuando inicias sesión. No vemos tu contraseña de GitHub.</li>
+    <li><strong>Token de acceso de GitHub:</strong> se almacena cifrado en nuestra infraestructura
+    para operar con tus repositorios (clonar, hacer commit y push, crear ramas) según los permisos
+    que otorgas.</li>
+    <li><strong>Repositorios y sesiones:</strong> los repositorios que conectas, las sesiones de
+    trabajo, los mensajes que intercambias con el agente y los archivos y diffs generados en esas
+    sesiones.</li>
+    <li><strong>Identificadores de notificaciones push:</strong> el token de notificaciones que
+    genera tu dispositivo (Expo/FCM/APNs) para entregarte avisos del agente.</li>
+    <li><strong>Datos de suscripción:</strong> los recibidos de RevenueCat y las tiendas de apps
+    (Apple App Store y Google Play) para validar tu suscripción y aplicar tus derechos. No tratamos
+    números de tarjeta: los pagos se procesan íntegramente en las tiendas.</li>
+  </ul>
+
+  <h2>2. Cómo usamos tus datos</h2>
+  <ul>
+    <li>Autenticarte y mantener tu sesión activa de forma segura.</li>
+    <li>Ejecutar el agente de código sobre los repositorios que tú eliges, en sandboxes de
+    ejecución aisladas.</li>
+    <li>Entregarte notificaciones push sobre el estado de tus sesiones.</li>
+    <li>Gestionar tu suscripción y validar compras o restauraciones.</li>
+    <li>Mejorar el servicio de forma agregada y prevenir abusos.</li>
+  </ul>
+
+  <h2>3. Dónde se procesan y almacenan</h2>
+  <p>Los datos se almacenan en servidores bajo control de Mantis Code (backend en
+  <code>api.mantiscode.app</code>) y en entornos de ejecución efímeros asociados a tu cuenta.
+  El contenido de tus sesiones y repos no se usa para entrenar modelos de terceros.</p>
+
+  <h2>4. Terceros</h2>
+  <ul>
+    <li><strong>GitHub:</strong> acceso a repositorios y operaciones git conforme a los scopes que
+    autorizas.</li>
+    <li><strong>RevenueCat:</strong> gestión de suscripciones y validación de compras.</li>
+    <li><strong>Apple y Google:</strong> procesamiento de pagos y entregas de notificaciones push
+    (APNs/FCM) a través de Expo.</li>
+    <li><strong>Proveedores de IA:</strong> las solicitudes del agente se envían al proveedor de
+    modelos de inteligencia artificial que TÚ configuras con tus propias credenciales (por ejemplo,
+    Anthropic u OpenAI). El tratamiento de esas solicitudes se rige por las políticas de dicho
+    proveedor. Nunca compartimos tus credenciales con terceros distintos del proveedor elegido.</li>
+  </ul>
+
+  <h2>5. Conservación y eliminación</h2>
+  <p>Conservamos tus datos mientras tu cuenta esté activa. Puedes cerrar tu sesión desde la
+  aplicación en cualquier momento, lo que destruye las instancias de ejecución asociadas y retira
+  el token de GitHub almacenado. Para solicitar la eliminación completa de tu cuenta y sus datos,
+  escribe a <a href="mailto:support@mantiscode.app">support@mantiscode.app</a>.</p>
+
+  <h2>6. Seguridad</h2>
+  <p>Aplicamos cifrado para los secretos almacenados (tokens de GitHub y credenciales de
+  proveedores), transporte cifrado (HTTPS/WSS), aislamiento de los entornos de ejecución y acceso
+  restringido por tokens a los servicios internos. Los sandboxes de ejecución aplican políticas de
+  red que impiden el acceso a nuestra infraestructura interna.</p>
+
+  <h2>7. Tus derechos</h2>
+  <p>Puedes acceder, rectificar o solicitar la eliminación de tus datos, así como revocar el acceso
+  de Mantis Code a tu cuenta de GitHub desde la configuración de tu cuenta de GitHub
+  (Settings → Applications). Si estás en la UE/EEE, también puedes ejercer tus derechos de acceso,
+  rectificación, supresión, oposición, limitación y portabilidad ante el responsable, y presentar
+  una reclamación ante la autoridad de control competente.</p>
+
+  <h2>8. Menores</h2>
+  <p>El Servicio no está dirigido a menores de 16 años y no recogemos deliberadamente datos de
+  menores.</p>
+
+  <h2>9. Cambios</h2>
+  <p>Publicaremos cualquier cambio de esta política en esta misma página, indicando la fecha de la
+  última actualización. Si el cambio es sustancial, te avisaremos también dentro de la aplicación.</p>
+</main>
+</body>
+</html>
